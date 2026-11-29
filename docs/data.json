@@ -1,202 +1,40 @@
 {
-  "window_bjt": "2026-11-27 15:38 ～ 2026-11-28 15:38",
-  "generated_at_bjt": "2026-11-28 15:38",
+  "window_bjt": "2026-11-28 15:14 ～ 2026-11-29 15:14",
+  "generated_at_bjt": "2026-11-29 15:14",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-11-28 13:01",
-        "source": "爱范儿",
-        "title": "德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展",
-        "url": "https://www.ifanr.com/1696001?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-28 11:30",
-        "source": "少数派",
-        "title": "「黑五」值得买：不容错过的数码硬件优惠",
-        "url": "https://sspai.com/post/119651",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-28 08:53",
+        "time": "2026-11-29 09:19",
         "source": "极客公园",
-        "title": "<![CDATA[AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作]]>",
-        "url": "http://www.geekpark.net/news/374621",
+        "title": "<![CDATA[谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元]]>",
+        "url": "http://www.geekpark.net/news/374627",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-11-28 08:47",
-        "source": "少数派",
-        "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
-        "url": "https://sspai.com/post/119686",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-28 00:41",
+        "time": "2026-11-28 23:09",
         "source": "爱范儿",
-        "title": "24.99 万元起！宝马新世代 i3 正式上市，纯电续航高达 1028km丨广州车展",
-        "url": "https://www.ifanr.com/1695987?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
+        "url": "https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-11-27 23:29",
+        "time": "2026-11-28 22:49",
         "source": "爱范儿",
-        "title": "9.69 万元，奇瑞 QQ3 变身一辆可以开咖啡馆的「QQ 啡车」丨广州车展",
-        "url": "https://www.ifanr.com/1695964?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展",
+        "url": "https://www.ifanr.com/1696066?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-11-27 20:20",
+        "time": "2026-11-28 22:13",
         "source": "爱范儿",
-        "title": "从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展",
-        "url": "https://www.ifanr.com/1695948?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 20:16",
-        "source": "爱范儿",
-        "title": "启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展",
-        "url": "https://www.ifanr.com/1695936?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 20:13",
-        "source": "爱范儿",
-        "title": "捷途纵横 R700 发布：华为乾崑智驾配大梁，家用硬派两手抓｜广州车展",
-        "url": "https://www.ifanr.com/1695926?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 20:11",
-        "source": "爱范儿",
-        "title": "43.99 万元，只有一个配置，岚图泰山纯电版带来了三腔空悬｜广州车展",
-        "url": "https://www.ifanr.com/1695915?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 20:09",
-        "source": "爱范儿",
-        "title": "限时 11.99 万元起，日产 NX7 标配宁德时代电池，还有Momenta 智驾｜广州车展",
-        "url": "https://www.ifanr.com/1695904?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 18:01",
-        "source": "爱范儿",
-        "title": "Agent 上车元年，支付宝造了一个行动座舱",
-        "url": "https://www.ifanr.com/1695888?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 17:26",
-        "source": "极客公园",
-        "title": "<![CDATA[大厂的应届生名额，正在先让给 AI 预算]]>",
-        "url": "http://www.geekpark.net/news/374601",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 17:17",
-        "source": "爱范儿",
-        "title": "阿维塔 T09 中国首秀，这是一辆可以在四座和六座之间切换的旗舰 SUV丨广州车展",
-        "url": "https://www.ifanr.com/1695875?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 17:06",
-        "source": "爱范儿",
-        "title": "Claude Opus 5.6 做出了史上最牛的 PPT，直接杀死比赛？",
-        "url": "https://www.ifanr.com/1695831?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 16:55",
-        "source": "爱范儿",
-        "title": "蔚来三大品牌首次同台亮相广州车展，ES8、乐道 L60 推出全新特别版车型丨广州车展",
-        "url": "https://www.ifanr.com/1695848?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 16:49",
-        "source": "爱范儿",
-        "title": "限时 25.49 万元起！奔驰纯电 GLC「大件夹抵食」",
-        "url": "https://www.ifanr.com/1695815?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 16:32",
-        "source": "少数派",
-        "title": "本周看什么 | 最近值得一看的 8 部作品",
-        "url": "https://sspai.com/post/119658",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 16:31",
-        "source": "爱范儿",
-        "title": "广汽丰田升级「厂家三担责」，不卡每年 3 万公里，磕碰起火也由厂家兜底｜广州车展",
-        "url": "https://www.ifanr.com/1695800?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 16:29",
-        "source": "极客公园",
-        "title": "<![CDATA[B 站十几年的家底，在 AI 时代「升值」]]>",
-        "url": "http://www.geekpark.net/news/374593",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 16:21",
-        "source": "爱范儿",
-        "title": "10.28 万元起，800V、后驱、原厂改装，零跑 Lafa5 想做一辆有趣的电动车丨广州车展",
-        "url": "https://www.ifanr.com/1695788?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-11-27 16:01",
-        "source": "爱范儿",
-        "title": "30.98 万元起！换装 800V 和三联屏的问界新 M7 亮相｜广州车展",
-        "url": "https://www.ifanr.com/1695775?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
+        "url": "https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
