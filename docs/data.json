@@ -1,40 +1,67 @@
 {
-  "window_bjt": "2026-11-28 15:14 ～ 2026-11-29 15:14",
-  "generated_at_bjt": "2026-11-29 15:14",
+  "window_bjt": "2026-11-29 16:03 ～ 2026-11-30 16:03",
+  "generated_at_bjt": "2026-11-30 16:03",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-11-29 09:19",
+        "time": "2026-11-30 15:28",
         "source": "极客公园",
-        "title": "<![CDATA[谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元]]>",
-        "url": "http://www.geekpark.net/news/374627",
+        "title": "<![CDATA[三十而立前夜, 广汽在广州车展交了一份怎样的答卷?]]>",
+        "url": "http://www.geekpark.net/news/374676",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-11-28 23:09",
-        "source": "爱范儿",
-        "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
-        "url": "https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign",
+        "time": "2026-11-30 14:57",
+        "source": "少数派",
+        "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+        "url": "https://sspai.com/post/119669",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-11-28 22:49",
+        "time": "2026-11-30 14:25",
         "source": "爱范儿",
-        "title": "在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展",
-        "url": "https://www.ifanr.com/1696066?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "豆包工作 × 即梦：把上下文变成创作资产，视觉创作简单到「对话即成片」",
+        "url": "https://www.ifanr.com/1696167?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-11-28 22:13",
+        "time": "2026-11-30 11:13",
+        "source": "少数派",
+        "title": "思维导图：要自己「画」，不要「读」别人的",
+        "url": "https://sspai.com/post/119533",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-11-30 09:28",
+        "source": "极客公园",
+        "title": "<![CDATA[A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来]]>",
+        "url": "http://www.geekpark.net/news/374635",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-11-30 08:32",
         "source": "爱范儿",
-        "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
-        "url": "https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+        "url": "https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-11-30 07:29",
+        "source": "少数派",
+        "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+        "url": "https://sspai.com/post/119766",
         "topic": "",
         "impact": "",
         "crosscheck": false
