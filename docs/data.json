@@ -1,157 +1,139 @@
 {
-  "window_bjt": "2026-11-30 23:56 ～ 2026-12-01 23:56",
-  "generated_at_bjt": "2026-12-01 23:56",
+  "window_bjt": "2026-12-02 05:25 ～ 2026-12-03 05:25",
+  "generated_at_bjt": "2026-12-03 05:25",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-12-01 22:31",
+        "time": "2026-12-02 21:17",
         "source": "极客公园",
-        "title": "<![CDATA[1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线]]>",
-        "url": "http://www.geekpark.net/news/374753",
+        "title": "<![CDATA[鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者]]>",
+        "url": "http://www.geekpark.net/news/374815",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-01 21:28",
-        "source": "极客公园",
-        "title": "<![CDATA[互相猜忌的硅谷，又一起给 AI「自进化」喊刹车]]>",
-        "url": "http://www.geekpark.net/news/374752",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-01 20:01",
-        "source": "极客公园",
-        "title": "<![CDATA[在手机上做 AI 视频，LibTV APP 真让我玩爽了]]>",
-        "url": "http://www.geekpark.net/news/374751",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-01 18:54",
+        "time": "2026-12-02 18:06",
         "source": "爱范儿",
-        "title": "实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作",
-        "url": "https://www.ifanr.com/1697071?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "以前修图靠手艺，现在还能靠小艺？",
+        "url": "https://www.ifanr.com/1697741?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-01 17:08",
+        "time": "2026-12-02 17:52",
+        "source": "爱范儿",
+        "title": "密码学要完了，你的密码也要完了｜附防范指南",
+        "url": "https://www.ifanr.com/1697692?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-02 17:44",
+        "source": "爱范儿",
+        "title": "这个 299 美元的「钥匙扣」，可能是明年最有趣的 AI 硬件 &#124; AI 器物志",
+        "url": "https://www.ifanr.com/1697668?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-02 17:31",
         "source": "少数派",
-        "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-        "url": "https://sspai.com/post/119862",
+        "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+        "url": "https://sspai.com/post/119918",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-01 17:08",
+        "time": "2026-12-02 17:01",
         "source": "爱范儿",
-        "title": "后 AI 时代，创造力即生产力",
-        "url": "https://www.ifanr.com/1697035?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」",
+        "url": "https://www.ifanr.com/1697546?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-01 15:00",
+        "time": "2026-12-02 14:55",
         "source": "少数派",
-        "title": "往返日本数次，这是我的东京购物地图",
-        "url": "https://sspai.com/post/119848",
+        "title": "入门到精通：从今天开始成为感冒专家",
+        "url": "https://sspai.com/post/84574",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-01 13:58",
+        "time": "2026-12-02 12:16",
         "source": "极客公园",
-        "title": "<![CDATA[Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速]]>",
-        "url": "http://www.geekpark.net/news/374731",
+        "title": "<![CDATA[机器人开始求签了，年轻人还想让它干点什么？]]>",
+        "url": "http://www.geekpark.net/news/374784",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-01 12:36",
+        "time": "2026-12-02 12:12",
         "source": "爱范儿",
-        "title": "逐际动力提出机器人岗位价值的衡量标准，开始回答「一台机器人，究竟值多少钱？」",
-        "url": "https://www.ifanr.com/1696879?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了",
+        "url": "https://www.ifanr.com/1697383?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-01 12:05",
-        "source": "爱范儿",
-        "title": "告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？",
-        "url": "https://www.ifanr.com/1696832?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-01 11:22",
-        "source": "爱范儿",
-        "title": "突发！Claude连发4篇密码学论文，揭秘「互联网差点熔化」的48小时",
-        "url": "https://www.ifanr.com/1696846?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-01 11:10",
-        "source": "爱范儿",
-        "title": "48小时，150 个复杂具身任务，自变量举办的黑客松更像是一场开发者大会",
-        "url": "https://www.ifanr.com/1696839?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-01 10:58",
+        "time": "2026-12-02 11:37",
         "source": "少数派",
-        "title": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
-        "url": "https://sspai.com/post/119006",
+        "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+        "url": "https://sspai.com/post/119867",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-01 08:21",
+        "time": "2026-12-02 10:21",
+        "source": "爱范儿",
+        "title": "保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？",
+        "url": "https://www.ifanr.com/1697178?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-02 09:50",
+        "source": "爱范儿",
+        "title": "「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义",
+        "url": "https://www.ifanr.com/1697143?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-02 08:56",
         "source": "少数派",
-        "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
-        "url": "https://sspai.com/post/119840",
+        "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+        "url": "https://sspai.com/post/119902",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-01 08:20",
+        "time": "2026-12-02 08:26",
         "source": "极客公园",
-        "title": "<![CDATA[与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道]]>",
-        "url": "http://www.geekpark.net/news/374705",
+        "title": "<![CDATA[英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道]]>",
+        "url": "http://www.geekpark.net/news/374758",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-01 08:02",
+        "time": "2026-12-02 07:51",
         "source": "爱范儿",
-        "title": "早报｜曝iPhone Duo小幅减产/Claude宣布推迟新模型训练/AI素养将纳入中小学综合素质评价",
-        "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-01 06:16",
-        "source": "爱范儿",
-        "title": "刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了",
-        "url": "https://www.ifanr.com/1696778?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
+        "url": "https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
