@@ -1,58 +1,94 @@
 {
-  "window_bjt": "2026-12-04 15:34 ～ 2026-12-05 15:34",
-  "generated_at_bjt": "2026-12-05 15:34",
+  "window_bjt": "2026-12-05 15:22 ～ 2026-12-06 15:22",
+  "generated_at_bjt": "2026-12-06 15:22",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-12-05 12:00",
+        "time": "2026-12-06 15:00",
         "source": "爱范儿",
-        "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
-        "url": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "你的音乐年度报告，怎么越来越有 AI 味了？",
+        "url": "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-05 10:03",
-        "source": "爱范儿",
-        "title": "用了 AI 之后，我变得不幸福了",
-        "url": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-05 08:28",
-        "source": "爱范儿",
-        "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
-        "url": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-05 08:10",
+        "time": "2026-12-06 08:38",
         "source": "极客公园",
-        "title": "<![CDATA[传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道]]>",
-        "url": "http://www.geekpark.net/news/374930",
+        "title": "<![CDATA[AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元]]>",
+        "url": "http://www.geekpark.net/news/374941",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-04 18:39",
-        "source": "少数派",
-        "title": "本周看什么 | 最近值得一看的 9 部作品",
-        "url": "https://sspai.com/post/120038",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-04 16:48",
+        "time": "2026-12-06 07:42",
         "source": "爱范儿",
-        "title": "AI 已经能「开盒」所有人",
-        "url": "https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+        "url": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-05 23:42",
+        "source": "爱范儿",
+        "title": "鸿蒙星光盛典把排面留给伙伴",
+        "url": "https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-05 22:16",
+        "source": "极客公园",
+        "title": "<![CDATA[刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27]]>",
+        "url": "http://www.geekpark.net/news/374938",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-05 17:01",
+        "source": "少数派",
+        "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+        "url": "https://sspai.com/prime/story/inside-release-notes-261205",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-05 16:44",
+        "source": "极客公园",
+        "title": "<![CDATA[20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云]]>",
+        "url": "http://www.geekpark.net/news/374937",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-05 16:42",
+        "source": "极客公园",
+        "title": "<![CDATA[用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布]]>",
+        "url": "http://www.geekpark.net/news/374936",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-05 16:38",
+        "source": "极客公园",
+        "title": "<![CDATA[豆包工作 AI 同事发布：Agent 进企业，换了一种方式]]>",
+        "url": "http://www.geekpark.net/news/374935",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-05 15:57",
+        "source": "少数派",
+        "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+        "url": "https://sspai.com/post/120053",
         "topic": "",
         "impact": "",
         "crosscheck": false
