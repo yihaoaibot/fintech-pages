@@ -1,76 +1,112 @@
 {
-  "window_bjt": "2026-12-06 15:56 ～ 2026-12-07 15:56",
-  "generated_at_bjt": "2026-12-07 15:56",
+  "window_bjt": "2026-12-07 18:51 ～ 2026-12-08 18:51",
+  "generated_at_bjt": "2026-12-08 18:51",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-12-07 12:00",
-        "source": "爱范儿",
-        "title": "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS",
-        "url": "https://www.ifanr.com/1699109?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-07 10:51",
-        "source": "爱范儿",
-        "title": "体量直逼 ET7！全新 ET5T 越级归来，旅行车正在成为主流",
-        "url": "https://www.ifanr.com/1699139?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-07 10:32",
+        "time": "2026-12-08 17:00",
         "source": "少数派",
-        "title": "LaunchOS：原生的启动台，给念旧的你",
-        "url": "https://sspai.com/post/103701",
+        "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+        "url": "https://sspai.com/post/120201",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-07 09:40",
-        "source": "爱范儿",
-        "title": "iPhone 输入法的「恐怖谷」，其实一点不恐怖",
-        "url": "https://www.ifanr.com/1699083?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-07 08:27",
-        "source": "极客公园",
-        "title": "<![CDATA[苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI]]>",
-        "url": "http://www.geekpark.net/news/374949",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-07 08:00",
-        "source": "爱范儿",
-        "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
-        "url": "https://www.ifanr.com/1699040?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-07 07:28",
+        "time": "2026-12-08 15:21",
         "source": "少数派",
-        "title": "派早报：特斯拉 FSD 在中国落地",
-        "url": "https://sspai.com/post/120108",
+        "title": "我的 2026 年度好物",
+        "url": "https://sspai.com/post/120162",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-06 17:09",
+        "time": "2026-12-08 11:09",
+        "source": "少数派",
+        "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+        "url": "https://sspai.com/post/120065",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-08 10:34",
+        "source": "爱范儿",
+        "title": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流",
+        "url": "https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-08 09:48",
+        "source": "爱范儿",
+        "title": "苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store",
+        "url": "https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-08 09:43",
+        "source": "爱范儿",
+        "title": "14.77 万元起！吉利星越 L PLUS 上市，这次轮到蓝牌车卷配置了",
+        "url": "https://www.ifanr.com/1699431?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-08 09:07",
+        "source": "爱范儿",
+        "title": "实测阿里 HappyWan，我终于体会到了 AI 拍大片的快乐",
+        "url": "https://www.ifanr.com/1699339?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-08 08:41",
         "source": "极客公园",
-        "title": "<![CDATA[当好产品开始懂得「分寸感」：2026 年度极客最爱好物]]>",
-        "url": "http://www.geekpark.net/news/374948",
+        "title": "<![CDATA[SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道]]>",
+        "url": "http://www.geekpark.net/news/375031",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-08 08:17",
+        "source": "爱范儿",
+        "title": "早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航",
+        "url": "https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-08 08:15",
+        "source": "少数派",
+        "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+        "url": "https://sspai.com/post/120177",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-08 01:43",
+        "source": "极客公园",
+        "title": "<![CDATA[2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了]]>",
+        "url": "http://www.geekpark.net/news/375030",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-07 22:19",
+        "source": "极客公园",
+        "title": "<![CDATA[国产大模型，出了一口恶气]]>",
+        "url": "http://www.geekpark.net/news/375027",
         "topic": "",
         "impact": "",
         "crosscheck": false
