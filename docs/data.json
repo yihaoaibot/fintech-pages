@@ -1,166 +1,112 @@
 {
-  "window_bjt": "2026-12-08 19:08 ～ 2026-12-09 19:08",
-  "generated_at_bjt": "2026-12-09 19:08",
+  "window_bjt": "2026-12-10 22:57 ～ 2026-12-11 22:57",
+  "generated_at_bjt": "2026-12-11 22:57",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-12-09 18:22",
+        "time": "2026-12-11 19:44",
         "source": "极客公园",
-        "title": "<![CDATA[决战 384 天：阿里与荣耀战略合作始末]]>",
-        "url": "http://www.geekpark.net/news/375142",
+        "title": "<![CDATA[杨慧：AI 的下一次提速，可能来自量子计算]]>",
+        "url": "http://www.geekpark.net/news/375287",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-09 18:00",
-        "source": "爱范儿",
-        "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
-        "url": "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-09 17:30",
+        "time": "2026-12-11 18:43",
         "source": "少数派",
-        "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
-        "url": "https://sspai.com/post/120244",
+        "title": "本周看什么 | 最近值得一看的 11 部作品",
+        "url": "https://sspai.com/post/120420",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-09 15:00",
+        "time": "2026-12-11 18:00",
+        "source": "爱范儿",
+        "title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+        "url": "https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-11 16:56",
+        "source": "爱范儿",
+        "title": "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」",
+        "url": "https://www.ifanr.com/1700605?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-11 16:24",
+        "source": "爱范儿",
+        "title": "把六个座位换成六个气缸，宝马 M240i 才是「理想的家」",
+        "url": "https://www.ifanr.com/1700562?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-11 15:00",
         "source": "少数派",
-        "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
-        "url": "https://sspai.com/post/120224",
+        "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+        "url": "https://sspai.com/post/84834",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-09 15:00",
+        "time": "2026-12-11 13:17",
         "source": "爱范儿",
-        "title": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」",
-        "url": "https://www.ifanr.com/1699637?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战",
+        "url": "https://www.ifanr.com/1700415?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-09 14:02",
-        "source": "极客公园",
-        "title": "<![CDATA[不是「用 AI 改造一切」，而是「为 AI 改造一切」]]>",
-        "url": "http://www.geekpark.net/news/375115",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-09 13:53",
+        "time": "2026-12-11 12:41",
         "source": "爱范儿",
-        "title": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
-        "url": "https://www.ifanr.com/1699870?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车",
+        "url": "https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-09 13:15",
-        "source": "爱范儿",
-        "title": "极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意",
-        "url": "https://www.ifanr.com/1699901?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-09 11:06",
-        "source": "爱范儿",
-        "title": "安卓秒变Steam掌机！教你把PC游戏放进口袋",
-        "url": "https://www.ifanr.com/1699851?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-09 10:41",
+        "time": "2026-12-11 10:45",
         "source": "少数派",
-        "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
-        "url": "https://sspai.com/post/120073",
+        "title": "AI 时代，孩子还需要培养阅读能力吗？",
+        "url": "https://sspai.com/post/118462",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-09 10:36",
-        "source": "极客公园",
-        "title": "<![CDATA[对话即梦 AI：500 天后，视频能像文字一样被编辑吗？]]>",
-        "url": "http://www.geekpark.net/news/375098",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-09 10:26",
-        "source": "极客公园",
-        "title": "<![CDATA[姜昱辰：为什么 OPPO 要跳出手机，做一款只有 9.8 克的 AI 硬件？]]>",
-        "url": "http://www.geekpark.net/news/375094",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-09 10:05",
-        "source": "爱范儿",
-        "title": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」",
-        "url": "https://www.ifanr.com/1699718?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-09 08:30",
+        "time": "2026-12-11 08:43",
         "source": "少数派",
-        "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
-        "url": "https://sspai.com/post/120249",
+        "title": "派早报：小米推出多款新品等",
+        "url": "https://sspai.com/post/120372",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-09 08:13",
-        "source": "爱范儿",
-        "title": "早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价���做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
-        "url": "https://www.ifanr.com/1699752?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-09 07:48",
+        "time": "2026-12-11 08:21",
         "source": "极客公园",
-        "title": "<![CDATA[字节组织调整，CEO 任大模型负责人；国内首推智驾险，覆盖小米理想赛力斯等公司；卢伟冰谈小米 18 定价，肯定高过 4899｜极客早知道]]>",
-        "url": "http://www.geekpark.net/news/375087",
+        "title": "<![CDATA[小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起]]>",
+        "url": "http://www.geekpark.net/news/375238",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-08 20:24",
+        "time": "2026-12-11 08:10",
         "source": "爱范儿",
-        "title": "影石终于想明白了，自拍屏该怎么做",
-        "url": "https://www.ifanr.com/1699662?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-08 19:21",
-        "source": "爱范儿",
-        "title": "首发实测：最有「活人感」的数字人来了，复联 5 上映前，我跟「雷神索尔」聊了聊育儿经",
-        "url": "https://www.ifanr.com/1699618?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
+        "url": "https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
