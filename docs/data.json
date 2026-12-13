@@ -1,67 +1,31 @@
 {
-  "window_bjt": "2026-12-11 22:44 ～ 2026-12-12 22:44",
-  "generated_at_bjt": "2026-12-12 22:44",
+  "window_bjt": "2026-12-12 21:16 ～ 2026-12-13 21:16",
+  "generated_at_bjt": "2026-12-13 21:16",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-12-12 15:53",
+        "time": "2026-12-13 11:00",
+        "source": "爱范儿",
+        "title": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
+        "url": "https://www.ifanr.com/1700755?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-13 10:48",
         "source": "少数派",
-        "title": "如何看待可穿戴设备给出的健康建议？",
-        "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+        "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+        "url": "https://sspai.com/post/118271",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-12 14:40",
-        "source": "少数派",
-        "title": "2026 全球主流 AI 大模型实测盘点",
-        "url": "https://sspai.com/post/120297",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-12 12:08",
-        "source": "爱范儿",
-        "title": "这颗星球，总有一些生命让人念念不忘",
-        "url": "https://www.ifanr.com/1700729?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-12 09:00",
-        "source": "爱范儿",
-        "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
-        "url": "https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-12 08:44",
+        "time": "2026-12-13 08:21",
         "source": "极客公园",
-        "title": "<![CDATA[GPT-6.3 Astra发布，解锁音频理解；央视曝光 AI 短剧课程骗局；《GTA 6》获 TGA 2026 年度游戏｜极客早知道]]>",
-        "url": "http://www.geekpark.net/news/375291",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-12 07:35",
-        "source": "爱范儿",
-        "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
-        "url": "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-12 00:37",
-        "source": "极客公园",
-        "title": "<![CDATA[爆款沉淀一年半后，小米眼镜想帮 AI 看清你]]>",
-        "url": "http://www.geekpark.net/news/375290",
+        "title": "<![CDATA[华为：2026 营收望超万亿，昇腾发货破百万；比尔·盖茨：黄仁勋并非无可替代；国际汽联：F1 需要中国车队，已有多家意向]]>",
+        "url": "http://www.geekpark.net/news/375295",
         "topic": "",
         "impact": "",
         "crosscheck": false
