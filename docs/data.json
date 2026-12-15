@@ -1,166 +1,157 @@
 {
-  "window_bjt": "2026-12-13 21:55 ～ 2026-12-14 21:55",
-  "generated_at_bjt": "2026-12-14 21:55",
+  "window_bjt": "2026-12-15 03:29 ～ 2026-12-16 03:29",
+  "generated_at_bjt": "2026-12-16 03:29",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-12-14 20:37",
+        "time": "2026-12-15 21:13",
         "source": "爱范儿",
-        "title": "玛莎拉蒂换标尊界，究竟是谁高攀了谁？",
-        "url": "https://www.ifanr.com/1701143?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+        "url": "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-14 19:43",
+        "time": "2026-12-15 17:12",
         "source": "爱范儿",
-        "title": "AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」",
-        "url": "https://www.ifanr.com/1701115?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧",
+        "url": "https://www.ifanr.com/1701630?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-14 19:27",
-        "source": "极客公园",
-        "title": "<![CDATA[鸿蒙破亿之后：让开发者把生意做下去]]>",
-        "url": "http://www.geekpark.net/news/375367",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-14 18:14",
-        "source": "爱范儿",
-        "title": "不挑设备、没有续航焦虑：Bose 用一根 USB-C 线，让降噪耳机回归「即插即用」",
-        "url": "https://www.ifanr.com/1700529?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-14 18:09",
-        "source": "极客公园",
-        "title": "<![CDATA[走！一起去 CES，把你的硬件卖到全世界]]>",
-        "url": "http://www.geekpark.net/news/375366",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-14 17:49",
-        "source": "爱范儿",
-        "title": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
-        "url": "https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-14 17:48",
-        "source": "极客公园",
-        "title": "<![CDATA[豆包手机，没能扛过 2026]]>",
-        "url": "http://www.geekpark.net/news/375362",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-14 17:40",
+        "time": "2026-12-15 17:03",
         "source": "少数派",
-        "title": "派评 | 近期值得关注的 App",
-        "url": "https://sspai.com/post/120675",
+        "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+        "url": "https://sspai.com/post/120727",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-14 17:30",
-        "source": "爱范儿",
-        "title": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
-        "url": "https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-14 16:12",
+        "time": "2026-12-15 15:37",
         "source": "少数派",
-        "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
-        "url": "https://sspai.com/post/120661",
+        "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+        "url": "https://sspai.com/post/120587",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-14 16:05",
+        "time": "2026-12-15 15:06",
         "source": "爱范儿",
-        "title": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
-        "url": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+        "url": "https://www.ifanr.com/1701296?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-14 12:12",
+        "time": "2026-12-15 15:00",
         "source": "爱范儿",
-        "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
-        "url": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "Apple Watch，苹果第一个被抵制的 AI 硬件",
+        "url": "https://www.ifanr.com/1701566?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-14 12:10",
-        "source": "爱范儿",
-        "title": "iPhone 20 周年最强新品潮，苹果还藏了一款你买不到的硬件",
-        "url": "https://www.ifanr.com/1700842?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-14 11:30",
-        "source": "爱范儿",
-        "title": "拍照讲究天时地利人和，现在「天时」可以自己造了",
-        "url": "https://www.ifanr.com/1700831?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-14 10:42",
-        "source": "爱范儿",
-        "title": "领克 900L 上市，28.98 万元的七座大车，装下了一家人，也装下了这个品牌的十年",
-        "url": "https://www.ifanr.com/1700814?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-14 10:00",
+        "time": "2026-12-15 11:57",
         "source": "少数派",
-        "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-        "url": "https://sspai.com/post/120610",
+        "title": "这个跨年夜，来贵阳和科技一起过节",
+        "url": "https://sspai.com/post/120730",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-14 08:01",
+        "time": "2026-12-15 10:56",
         "source": "爱范儿",
-        "title": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」",
-        "url": "https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？",
+        "url": "https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-14 07:31",
+        "time": "2026-12-15 10:48",
+        "source": "爱范儿",
+        "title": "小作坊借 AI 爆改米其林，「外卖刺客」你防得住吗？",
+        "url": "https://www.ifanr.com/1701474?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-15 10:45",
         "source": "少数派",
-        "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
-        "url": "https://sspai.com/post/120643",
+        "title": "国行 Apple 智能正式发布：这些功能已经准备好",
+        "url": "https://sspai.com/post/118404",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-15 10:36",
+        "source": "爱范儿",
+        "title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
+        "url": "https://www.ifanr.com/1701436?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-15 10:35",
+        "source": "爱范儿",
+        "title": "为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切",
+        "url": "https://www.ifanr.com/1701040?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-15 09:04",
+        "source": "爱范儿",
+        "title": "生成时长卷到 45 秒后，可灵 4.5 Preview 决定先拼「真演技」和「大场面」",
+        "url": "https://www.ifanr.com/1701381?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-15 09:00",
+        "source": "爱范儿",
+        "title": "《时代》年度人物的事，能叫偷书吗？",
+        "url": "https://www.ifanr.com/1700594?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-15 08:20",
+        "source": "少数派",
+        "title": "派早报：vivo 发布 vivo S70 系列新机等",
+        "url": "https://sspai.com/post/120722",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-15 08:04",
+        "source": "爱范儿",
+        "title": "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线",
+        "url": "https://www.ifanr.com/1701326?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-15 06:52",
+        "source": "爱范儿",
+        "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+        "url": "https://www.ifanr.com/1701279?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
