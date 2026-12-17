@@ -1,8 +1,80 @@
 {
-  "window_bjt": "2026-12-15 19:44 ～ 2026-12-16 19:44",
-  "generated_at_bjt": "2026-12-16 19:44",
+  "window_bjt": "2026-12-16 13:42 ～ 2026-12-17 13:42",
+  "generated_at_bjt": "2026-12-17 13:42",
   "buckets": {
     "us-ai-chip": [
+      {
+        "time": "2026-12-17 12:24",
+        "source": "少数派",
+        "title": "趁着年底，我们把几款复古周边做成了盲盒",
+        "url": "https://sspai.com/post/120850",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-17 11:30",
+        "source": "少数派",
+        "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+        "url": "https://sspai.com/post/120537",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-17 11:00",
+        "source": "爱范儿",
+        "title": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
+        "url": "https://www.ifanr.com/1702040?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-17 10:34",
+        "source": "爱范儿",
+        "title": "民航局回应充电宝新规，我们的充电宝还能上飞机吗？&#124; 附选购攻略",
+        "url": "https://www.ifanr.com/1702117?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-17 08:40",
+        "source": "少数派",
+        "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+        "url": "https://sspai.com/post/120876",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-17 08:00",
+        "source": "爱范儿",
+        "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝���规/汽车新国标要求保留实体按键",
+        "url": "https://www.ifanr.com/1702057?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-17 06:55",
+        "source": "爱范儿",
+        "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+        "url": "https://www.ifanr.com/1702019?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-16 21:50",
+        "source": "爱范儿",
+        "title": "《复联 5》口碑出炉，看电影前你需要知道这些｜附影院指南",
+        "url": "https://www.ifanr.com/1701988?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
       {
         "time": "2026-12-16 17:31",
         "source": "爱范儿",
@@ -35,42 +107,6 @@
         "source": "爱范儿",
         "title": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
         "url": "https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-16 11:08",
-        "source": "少数派",
-        "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-        "url": "https://sspai.com/post/118379",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-16 09:30",
-        "source": "少数派",
-        "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
-        "url": "https://sspai.com/post/120800",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-16 08:18",
-        "source": "爱范儿",
-        "title": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
-        "url": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-15 21:13",
-        "source": "爱范儿",
-        "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
-        "url": "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
