@@ -1,103 +1,94 @@
 {
-  "window_bjt": "2026-12-17 13:09 ～ 2026-12-18 13:09",
-  "generated_at_bjt": "2026-12-18 13:09",
+  "window_bjt": "2026-12-18 12:59 ～ 2026-12-19 12:59",
+  "generated_at_bjt": "2026-12-19 12:59",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-12-18 11:07",
+        "time": "2026-12-19 09:49",
         "source": "爱范儿",
-        "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
-        "url": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
+        "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-18 11:00",
+        "time": "2026-12-19 08:50",
         "source": "爱范儿",
-        "title": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
-        "url": "https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+        "url": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-18 10:48",
+        "time": "2026-12-18 22:21",
+        "source": "爱范儿",
+        "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
+        "url": "https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-18 21:57",
+        "source": "爱范儿",
+        "title": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
+        "url": "https://www.ifanr.com/1702630?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-18 20:16",
+        "source": "爱范儿",
+        "title": "AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话",
+        "url": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-18 18:03",
+        "source": "爱范儿",
+        "title": "给汽车智驾开会员，为什么让人这么别扭？",
+        "url": "https://www.ifanr.com/1702556?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-18 18:03",
+        "source": "爱范儿",
+        "title": "博主教我学 AI，ChatGPT 却说这是在毁掉我？",
+        "url": "https://www.ifanr.com/1702504?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-18 17:41",
         "source": "少数派",
-        "title": "11月音乐精选：听这6张专辑，开启新的缘分",
-        "url": "https://sspai.com/post/120946",
+        "title": "本周看什么 | 最近值得一看的 9 部作品",
+        "url": "https://sspai.com/post/120995",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-18 08:47",
+        "time": "2026-12-18 16:08",
         "source": "少数派",
-        "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
-        "url": "https://sspai.com/post/120954",
+        "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+        "url": "https://sspai.com/prime/story/inside-release-notes-261218",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-18 08:30",
-        "source": "爱范儿",
-        "title": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
-        "url": "https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-17 20:21",
-        "source": "爱范儿",
-        "title": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
-        "url": "https://www.ifanr.com/1701692?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-17 20:21",
-        "source": "爱范儿",
-        "title": "为什么模型总在「大智」与「大傻」之间反复横跳？",
-        "url": "https://www.ifanr.com/1701882?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-17 18:29",
-        "source": "爱范儿",
-        "title": "当一首 AI 神曲有了「真人版」…",
-        "url": "https://www.ifanr.com/1702267?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-17 17:18",
+        "time": "2026-12-18 14:53",
         "source": "少数派",
-        "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
-        "url": "https://sspai.com/post/99910",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-17 14:16",
-        "source": "少数派",
-        "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
-        "url": "https://sspai.com/post/120090",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-17 14:16",
-        "source": "爱范儿",
-        "title": "英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
-        "url": "https://www.ifanr.com/1702191?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+        "url": "https://sspai.com/post/119798",
         "topic": "",
         "impact": "",
         "crosscheck": false
