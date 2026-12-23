@@ -1,139 +1,121 @@
 {
-  "window_bjt": "2026-12-21 14:37 ～ 2026-12-22 14:37",
-  "generated_at_bjt": "2026-12-22 14:37",
+  "window_bjt": "2026-12-22 13:51 ～ 2026-12-23 13:51",
+  "generated_at_bjt": "2026-12-23 13:51",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-12-22 13:08",
+        "time": "2026-12-23 12:18",
         "source": "爱范儿",
-        "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
-        "url": "https://www.ifanr.com/1703599?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "人类首次！星舰实现「一塔双捕」，火箭完全复用时代正在到来",
+        "url": "https://www.ifanr.com/1703952?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-22 13:01",
-        "source": "爱范儿",
-        "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
-        "url": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-22 11:32",
-        "source": "爱范儿",
-        "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
-        "url": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-22 11:04",
+        "time": "2026-12-23 11:01",
         "source": "少数派",
-        "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
-        "url": "https://sspai.com/post/121051",
+        "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+        "url": "https://sspai.com/post/120623",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-22 08:27",
+        "time": "2026-12-23 10:20",
         "source": "爱范儿",
-        "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
-        "url": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
+        "url": "https://www.ifanr.com/1703895?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-22 08:20",
+        "time": "2026-12-23 09:54",
         "source": "爱范儿",
-        "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
-        "url": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow&#8217;s Product Awards 2026｜消费电子",
+        "url": "https://www.ifanr.com/1703844?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-22 08:17",
+        "time": "2026-12-23 09:31",
+        "source": "爱范儿",
+        "title": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
+        "url": "https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-23 09:13",
+        "source": "爱范儿",
+        "title": "定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活",
+        "url": "https://www.ifanr.com/1703809?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-23 08:18",
         "source": "少数派",
-        "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
-        "url": "https://sspai.com/post/121210",
+        "title": "派早报：《塞尔达传说》真人电影预告公布等",
+        "url": "https://sspai.com/post/121293",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-22 08:12",
+        "time": "2026-12-23 08:16",
         "source": "爱范儿",
-        "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
-        "url": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
+        "url": "https://www.ifanr.com/1703760?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-22 07:01",
+        "time": "2026-12-22 20:13",
         "source": "爱范儿",
-        "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
-        "url": "https://www.ifanr.com/1703387?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
+        "url": "https://www.ifanr.com/1703729?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-22 01:07",
+        "time": "2026-12-22 18:01",
         "source": "爱范儿",
-        "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
-        "url": "https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+        "url": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-22 00:45",
-        "source": "爱范儿",
-        "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
-        "url": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-21 18:17",
-        "source": "爱范儿",
-        "title": "让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界",
-        "url": "https://www.ifanr.com/1703201?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-21 17:29",
+        "time": "2026-12-22 17:03",
         "source": "少数派",
-        "title": "派评 | 近期值得关注的 App",
-        "url": "https://sspai.com/post/121178",
+        "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+        "url": "https://sspai.com/post/121233",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-21 15:32",
+        "time": "2026-12-22 16:45",
         "source": "爱范儿",
-        "title": "5000 万新手机将装上「二手内存」，但你先别慌",
-        "url": "https://www.ifanr.com/1702947?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "使用 Claude 的最好方法就是卸载 Claude",
+        "url": "https://www.ifanr.com/1703684?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-21 14:57",
+        "time": "2026-12-22 14:31",
         "source": "少数派",
-        "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
-        "url": "https://sspai.com/post/120733",
+        "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+        "url": "https://sspai.com/post/120416",
         "topic": "",
         "impact": "",
         "crosscheck": false
