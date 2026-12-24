@@ -1,121 +1,103 @@
 {
-  "window_bjt": "2026-12-22 13:51 ～ 2026-12-23 13:51",
-  "generated_at_bjt": "2026-12-23 13:51",
+  "window_bjt": "2026-12-23 13:56 ～ 2026-12-24 13:56",
+  "generated_at_bjt": "2026-12-24 13:56",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-12-23 12:18",
+        "time": "2026-12-24 13:37",
         "source": "爱范儿",
-        "title": "人类首次！星舰实现「一塔双捕」，火箭完全复用时代正在到来",
-        "url": "https://www.ifanr.com/1703952?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+        "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-23 11:01",
+        "time": "2026-12-24 12:00",
+        "source": "爱范儿",
+        "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
+        "url": "https://www.ifanr.com/1704177?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-24 11:08",
         "source": "少数派",
-        "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
-        "url": "https://sspai.com/post/120623",
+        "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+        "url": "https://sspai.com/post/121024",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-23 10:20",
-        "source": "爱范儿",
-        "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
-        "url": "https://www.ifanr.com/1703895?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-23 09:54",
-        "source": "爱范儿",
-        "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow&#8217;s Product Awards 2026｜消费电子",
-        "url": "https://www.ifanr.com/1703844?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-23 09:31",
-        "source": "爱范儿",
-        "title": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
-        "url": "https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-23 09:13",
-        "source": "爱范儿",
-        "title": "定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活",
-        "url": "https://www.ifanr.com/1703809?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-23 08:18",
+        "time": "2026-12-24 08:33",
         "source": "少数派",
-        "title": "派早报：《塞尔达传说》真人电影预告公布等",
-        "url": "https://sspai.com/post/121293",
+        "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+        "url": "https://sspai.com/post/121384",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-23 08:16",
+        "time": "2026-12-24 08:25",
         "source": "爱范儿",
-        "title": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
-        "url": "https://www.ifanr.com/1703760?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
+        "url": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-22 20:13",
+        "time": "2026-12-23 19:01",
         "source": "爱范儿",
-        "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
-        "url": "https://www.ifanr.com/1703729?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
+        "url": "https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-22 18:01",
-        "source": "爱范儿",
-        "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
-        "url": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-22 17:03",
+        "time": "2026-12-23 17:31",
         "source": "少数派",
-        "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-        "url": "https://sspai.com/post/121233",
+        "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+        "url": "https://sspai.com/post/120381",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-22 16:45",
+        "time": "2026-12-23 17:00",
         "source": "爱范儿",
-        "title": "使用 Claude 的最好方法就是卸载 Claude",
-        "url": "https://www.ifanr.com/1703684?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+        "url": "https://www.ifanr.com/1704092?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-22 14:31",
+        "time": "2026-12-23 16:00",
+        "source": "爱范儿",
+        "title": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+        "url": "https://www.ifanr.com/1704029?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-23 15:43",
+        "source": "爱范儿",
+        "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
+        "url": "https://www.ifanr.com/1704005?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-23 14:49",
         "source": "少数派",
-        "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
-        "url": "https://sspai.com/post/120416",
+        "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+        "url": "https://sspai.com/post/119597",
         "topic": "",
         "impact": "",
         "crosscheck": false
