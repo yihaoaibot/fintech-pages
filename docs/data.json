@@ -1,13 +1,58 @@
 {
-  "window_bjt": "2026-12-26 13:33 ～ 2026-12-27 13:33",
-  "generated_at_bjt": "2026-12-27 13:33",
+  "window_bjt": "2026-12-27 14:09 ～ 2026-12-28 14:09",
+  "generated_at_bjt": "2026-12-28 14:09",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-12-27 11:00",
+        "time": "2026-12-28 12:02",
         "source": "爱范儿",
-        "title": "鸿蒙的第一个 1 亿，属于谁？",
-        "url": "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+        "url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-28 11:33",
+        "source": "少数派",
+        "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+        "url": "https://sspai.com/post/121230",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-28 10:00",
+        "source": "爱范儿",
+        "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+        "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-28 08:00",
+        "source": "爱范儿",
+        "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+        "url": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-28 07:21",
+        "source": "少数派",
+        "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+        "url": "https://sspai.com/post/121734",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-27 15:30",
+        "source": "少数派",
+        "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+        "url": "https://sspai.com/post/121442",
         "topic": "",
         "impact": "",
         "crosscheck": false
