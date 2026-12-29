@@ -1,58 +1,94 @@
 {
-  "window_bjt": "2026-12-27 14:09 ～ 2026-12-28 14:09",
-  "generated_at_bjt": "2026-12-28 14:09",
+  "window_bjt": "2026-12-28 14:57 ～ 2026-12-29 14:57",
+  "generated_at_bjt": "2026-12-29 14:57",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-12-28 12:02",
+        "time": "2026-12-29 12:00",
         "source": "爱范儿",
-        "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
-        "url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
+        "url": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-28 11:33",
+        "time": "2026-12-29 10:39",
         "source": "少数派",
-        "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
-        "url": "https://sspai.com/post/121230",
+        "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+        "url": "https://sspai.com/post/120982",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-28 10:00",
+        "time": "2026-12-29 10:07",
         "source": "爱范儿",
-        "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
-        "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "建议连夜卸载 Claude，这才叫 AI 安全",
+        "url": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-28 08:00",
+        "time": "2026-12-29 08:41",
         "source": "爱范儿",
-        "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
-        "url": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+        "url": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-28 07:21",
+        "time": "2026-12-29 08:26",
         "source": "少数派",
-        "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-        "url": "https://sspai.com/post/121734",
+        "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+        "url": "https://sspai.com/post/121835",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-27 15:30",
+        "time": "2026-12-28 20:35",
+        "source": "爱范儿",
+        "title": "史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
+        "url": "https://www.ifanr.com/1705099?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-28 19:50",
+        "source": "爱范儿",
+        "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
+        "url": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-28 18:03",
         "source": "少数派",
-        "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
-        "url": "https://sspai.com/post/121442",
+        "title": "派评 | 近期值得关注的 App",
+        "url": "https://sspai.com/post/121804",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-28 16:49",
+        "source": "爱范儿",
+        "title": "史上最强 M 来了！四电机纯电宝马 M3 下周首发，全面超越燃油 M3",
+        "url": "https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-28 16:18",
+        "source": "爱范儿",
+        "title": "强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI",
+        "url": "https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
