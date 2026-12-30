@@ -1,94 +1,112 @@
 {
-  "window_bjt": "2026-12-28 14:57 ～ 2026-12-29 14:57",
-  "generated_at_bjt": "2026-12-29 14:57",
+  "window_bjt": "2026-12-29 14:07 ～ 2026-12-30 14:07",
+  "generated_at_bjt": "2026-12-30 14:07",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-12-29 12:00",
-        "source": "爱范儿",
-        "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
-        "url": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-29 10:39",
+        "time": "2026-12-30 10:13",
         "source": "少数派",
-        "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
-        "url": "https://sspai.com/post/120982",
+        "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+        "url": "https://sspai.com/post/121562",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-29 10:07",
+        "time": "2026-12-30 09:20",
         "source": "爱范儿",
-        "title": "建议连夜卸载 Claude，这才叫 AI 安全",
-        "url": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级",
+        "url": "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-29 08:41",
+        "time": "2026-12-30 09:04",
         "source": "爱范儿",
-        "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
-        "url": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+        "url": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-29 08:26",
+        "time": "2026-12-30 08:14",
+        "source": "爱范儿",
+        "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
+        "url": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-30 07:54",
         "source": "少数派",
-        "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
-        "url": "https://sspai.com/post/121835",
+        "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+        "url": "https://sspai.com/post/121914",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-28 20:35",
+        "time": "2026-12-30 00:01",
         "source": "爱范儿",
-        "title": "史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
-        "url": "https://www.ifanr.com/1705099?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "2027 国补最全解读：买手机的抓紧，买车的再等等！",
+        "url": "https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-28 19:50",
+        "time": "2026-12-29 21:29",
         "source": "爱范儿",
-        "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
-        "url": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "100.99 万元的腾势 Z，不想学保时捷 718，更想做纯电时代的 GT-R",
+        "url": "https://www.ifanr.com/1705197?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-28 18:03",
+        "time": "2026-12-29 17:15",
+        "source": "爱范儿",
+        "title": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
+        "url": "https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-29 17:03",
         "source": "少数派",
-        "title": "派评 | 近期值得关注的 App",
-        "url": "https://sspai.com/post/121804",
+        "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+        "url": "https://sspai.com/post/121846",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-28 16:49",
+        "time": "2026-12-29 16:24",
         "source": "爱范儿",
-        "title": "史上最强 M 来了！四电机纯电宝马 M3 下周首发，全面超越燃油 M3",
-        "url": "https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人",
+        "url": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-28 16:18",
+        "time": "2026-12-29 15:00",
         "source": "爱范儿",
-        "title": "强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI",
-        "url": "https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
+        "url": "https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-29 14:23",
+        "source": "少数派",
+        "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+        "url": "https://sspai.com/post/121807",
         "topic": "",
         "impact": "",
         "crosscheck": false
