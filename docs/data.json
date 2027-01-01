@@ -1,103 +1,103 @@
 {
-  "window_bjt": "2026-12-30 14:06 ～ 2026-12-31 14:06",
-  "generated_at_bjt": "2026-12-31 14:06",
+  "window_bjt": "2026-12-31 14:40 ～ 2027-01-01 14:40",
+  "generated_at_bjt": "2027-01-01 14:40",
   "buckets": {
     "us-ai-chip": [
       {
-        "time": "2026-12-31 12:11",
-        "source": "爱范儿",
-        "title": "2027 年，这可能是你最该为 iPhone 做的第一件事",
-        "url": "https://www.ifanr.com/1705642?utm_source=rss&utm_medium=rss&utm_campaign",
+        "time": "2027-01-01 08:44",
+        "source": "极客公园",
+        "title": "<![CDATA[SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁]]>",
+        "url": "http://www.geekpark.net/news/376244",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-31 11:04",
+        "time": "2027-01-01 08:35",
+        "source": "爱范儿",
+        "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+        "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2027-01-01 07:50",
+        "source": "爱范儿",
+        "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+        "url": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2027-01-01 07:00",
+        "source": "爱范儿",
+        "title": "实测微信云备份：128GB iPhone 有救了？ &#124; 附微信瘦身指南",
+        "url": "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-31 19:57",
+        "source": "极客公园",
+        "title": "<![CDATA[当辅助驾驶越来越普及，我们该如何衡量它的进步？]]>",
+        "url": "http://www.geekpark.net/news/376242",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-31 19:20",
+        "source": "爱范儿",
+        "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+        "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-31 19:10",
+        "source": "爱范儿",
+        "title": "荷兰拒绝 AI 眼镜",
+        "url": "https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-31 19:05",
+        "source": "爱范儿",
+        "title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
+        "url": "https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign",
+        "topic": "",
+        "impact": "",
+        "crosscheck": false
+      },
+      {
+        "time": "2026-12-31 18:29",
         "source": "少数派",
-        "title": "城市漫游指南：在神户、在山与海之间散步",
-        "url": "https://sspai.com/post/121822",
+        "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+        "url": "https://sspai.com/post/122084",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-31 10:30",
+        "time": "2026-12-31 16:41",
         "source": "爱范儿",
-        "title": "影石的第一台微单来了，它能成为中国的富士理光吗？",
-        "url": "https://www.ifanr.com/1705584?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "天价「泡水事故车」！舒马赫亲选的 32 岁绝版布加迪即将上拍，估价超 5000 万",
+        "url": "https://www.ifanr.com/1705841?utm_source=rss&utm_medium=rss&utm_campaign",
         "topic": "",
         "impact": "",
         "crosscheck": false
       },
       {
-        "time": "2026-12-31 10:26",
-        "source": "爱范儿",
-        "title": "2027 汽车国补全解读！最高补 2 万元，第一次买车也能享受",
-        "url": "https://www.ifanr.com/1705562?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-31 09:48",
-        "source": "爱范儿",
-        "title": "比亚迪给 300 万车主免单，但智驾「按月收费」才是更健康的生意",
-        "url": "https://www.ifanr.com/1705551?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-31 08:41",
+        "time": "2026-12-31 15:58",
         "source": "少数派",
-        "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
-        "url": "https://sspai.com/post/121983",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-31 08:13",
-        "source": "爱范儿",
-        "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
-        "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-30 22:59",
-        "source": "爱范儿",
-        "title": "生活没有那么多大事，但每一件小事都值得好好拍",
-        "url": "https://www.ifanr.com/1705455?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-30 17:41",
-        "source": "爱范儿",
-        "title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
-        "url": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-30 17:00",
-        "source": "少数派",
-        "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
-        "url": "https://sspai.com/post/121517",
-        "topic": "",
-        "impact": "",
-        "crosscheck": false
-      },
-      {
-        "time": "2026-12-30 15:00",
-        "source": "少数派",
-        "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
-        "url": "https://sspai.com/post/121770",
+        "title": "告别 2026，用这些数据回顾这一年",
+        "url": "https://sspai.com/post/121840",
         "topic": "",
         "impact": "",
         "crosscheck": false
